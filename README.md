@@ -25,3 +25,4 @@ python modern_weaknesses/ecb_mode_detection.py
 * **Substitution & Polyalphabetic Ciphers:** Replace classical letter-substitution schemes with modern authenticated encryption (e.g., AES-GCM or ChaCha20-Poly1305).
 * **Repeating-Key XOR:** Never reuse a static key stream; generate cryptographically secure random nonces/IVs per message.
 * **ECB Mode:** Avoid Electronic Codebook (ECB) mode for multi-block data; use randomized modes like GCM or CBC with unpredictable initialization vectors.
+* `notebooks/cryptanalysis_experiments.ipynb` — Interactive, reproducible Jupyter Notebook demonstrating $\chi^2$ distributions, Index of Coincidence spikes, Hamming distance curves, and ECB block-collision experiments.
